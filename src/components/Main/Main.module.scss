@@ -1,0 +1,27 @@
+.main {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 87px;
+  margin-bottom: 66px;
+}
+
+@media (max-width: 1000px) {
+  .main {
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 756px) {
+  .main {
+    gap: 30px;
+    margin-bottom: 40px;
+  }
+}
+
+@media (max-width: 375px) {
+  .main {
+    gap: 0;
+    margin-bottom: 24px;
+  }
+}

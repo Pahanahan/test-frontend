@@ -1,0 +1,33 @@
+.info {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 18px 20px 18px 30px;
+  background-color: #2d3233;
+  max-width: 500px;
+  border-radius: 20px;
+  margin-bottom: 30px;
+
+  &__text {
+    line-height: 130%;
+  }
+}
+
+@media (max-width: 756px) {
+  .info {
+    gap: 10px;
+    padding: 14px 20px;
+    margin-bottom: 30px;
+  }
+}
+
+@media (max-width: 375px) {
+  .info {
+    gap: 5px;
+    border-radius: 16px;
+
+    &__text {
+      font-size: 12px;
+    }
+  }
+}

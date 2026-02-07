@@ -1,0 +1,33 @@
+.pricing {
+  &__cards {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-bottom: 20px;
+  }
+}
+
+@media (max-width: 1000px) {
+  .pricing {
+    &__cards {
+      justify-content: center;
+    }
+  }
+}
+
+@media (max-width: 375px) {
+  .pricing {
+    &__cards {
+      margin-bottom: 24px;
+    }
+  }
+}
+
+@media (max-width: 320px) {
+  .pricing {
+    &__cards {
+      margin-bottom: 16px;
+    }
+  }
+}
